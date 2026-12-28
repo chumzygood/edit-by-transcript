@@ -1,0 +1,10 @@
+# Edit by Transcript
+
+Independent guides on editing talking videos by transcript, removing filler words, turning long videos into short clips, and adding captions.
+
+- [How to edit a video by editing its transcript](https://chumzygood.github.io/edit-by-transcript/guides/edit-video-by-editing-transcript/)
+- [How to remove filler words and long silences without sounding rushed](https://chumzygood.github.io/edit-by-transcript/guides/remove-filler-words-and-silences/)
+- [How to turn one long video into short clips](https://chumzygood.github.io/edit-by-transcript/guides/long-video-to-short-clips/)
+- [How to add accurate captions to videos and short clips](https://chumzygood.github.io/edit-by-transcript/guides/add-captions-to-videos/)
+- [How to edit a screen-recorded tutorial faster](https://chumzygood.github.io/edit-by-transcript/guides/edit-screen-recorded-tutorial/)
+- [A simple podcast editing workflow for solo hosts](https://chumzygood.github.io/edit-by-transcript/guides/podcast-editing-workflow/)

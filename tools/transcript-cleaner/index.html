@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free online transcript cleaner | Edit by Transcript</title>
+<meta name="description" content="Clean a transcript or SRT and WebVTT subtitles in your browser. Remove timestamps, highlight filler words, and copy or download the cleaned text without uploading it.">
+<link rel="canonical" href="https://editbytranscript.com/tools/transcript-cleaner/">
+<meta property="og:title" content="Free online transcript cleaner | Edit by Transcript">
+<meta property="og:description" content="Clean a transcript or SRT and WebVTT subtitles in your browser. Remove timestamps, highlight filler words, and copy or download the cleaned text without uploading it.">
+<meta property="og:url" content="https://editbytranscript.com/tools/transcript-cleaner/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="Edit by Transcript">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://editbytranscript.com/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edit by Transcript: edit talking videos by editing the text">
+<meta name="twitter:image" content="https://editbytranscript.com/assets/social-card.png">
+<meta name="twitter:title" content="Free online transcript cleaner | Edit by Transcript">
+<meta name="twitter:description" content="Clean a transcript or SRT and WebVTT subtitles in your browser. Remove timestamps, highlight filler words, and copy or download the cleaned text without uploading it.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://editbytranscript.com/#website", "name": "Edit by Transcript", "url": "https://editbytranscript.com/", "inLanguage": "en"}, {"@type": "WebApplication", "@id": "https://editbytranscript.com/tools/transcript-cleaner/#page", "name": "Free transcript and subtitle cleaner", "description": "Clean a transcript or SRT and WebVTT subtitles in your browser. Remove timestamps, highlight filler words, and copy or download the cleaned text without uploading it.", "url": "https://editbytranscript.com/tools/transcript-cleaner/", "inLanguage": "en", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "isPartOf": {"@id": "https://editbytranscript.com/#website"}, "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://editbytranscript.com/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://editbytranscript.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Free transcript and subtitle cleaner", "item": "https://editbytranscript.com/tools/transcript-cleaner/"}]}]}</script>
+</head>
+<body>
+<div class="topdisc"><div class="wrap">Affiliate disclosure: some links on this site may earn us a commission if you buy, at no extra cost to you. <a href="../../disclosure/">How this works</a>.</div></div>
+<header class="site"><div class="wrap bar"><a class="brand" href="../../">Edit by Transcript</a><nav><a href="../../guides/">Guides</a><a href="../../compare/">Compare tools</a><a href="../../tools/">Free tools</a><a href="../../about/">About</a></nav></div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../tools/">Free tools</a></nav>
+<h1>Free transcript and subtitle cleaner</h1>
+<p class="lede">Paste a transcript, SRT or WebVTT file to turn it into readable text. Your text is processed in this browser and is not uploaded or saved by this tool.</p>
+<form id="clean-form" class="card tool-form">
+<div class="field"><label for="c-file">Open a text or subtitle file (.txt, .srt, .vtt; up to 2 MB)</label><input type="file" id="c-file" accept=".txt,.srt,.vtt,text/plain,text/vtt"></div>
+<div class="field"><label for="c-input">Transcript or subtitles</label><textarea id="c-input" rows="10" spellcheck="false" placeholder="Paste your transcript here"></textarea></div>
+<fieldset><legend>Cleanup options</legend>
+<label class="check"><input type="checkbox" id="c-subs" checked> Remove SRT/WebVTT timing lines and subtitle numbers</label>
+<label class="check"><input type="checkbox" id="c-time" checked> Remove timestamps at the beginning of lines, such as [00:01:20]</label>
+<label class="check"><input type="checkbox" id="c-speaker"> Remove speaker labels such as Host: or [Speaker 1]:</label>
+<label class="check"><input type="checkbox" id="c-filler"> Remove the filler words um, uh, erm and uhm</label>
+<label class="check"><input type="checkbox" id="c-join" checked> Join subtitle lines into paragraphs</label>
+</fieldset>
+<div class="actions"><button type="submit" class="btn">Clean transcript</button><button type="button" class="btn alt" id="c-example">Load example</button><button type="button" class="secondary" id="c-clear">Clear</button></div>
+<p id="c-status" role="status" class="small"></p>
+</form>
+<section class="card" aria-labelledby="c-output-label">
+<h2 id="c-output-label">Cleaned text</h2>
+<p id="c-count" aria-live="polite"></p>
+<label class="sr-only" for="c-output">Cleaned transcript</label>
+<textarea id="c-output" rows="10" readonly></textarea>
+<div class="actions"><button type="button" class="btn" id="c-copy">Copy cleaned text</button><button type="button" class="btn alt" id="c-download">Download .txt</button></div>
+<h3>Possible filler words remaining</h3>
+<p class="small">Words like "like" and phrases like "you know" are highlighted here for review, but they are not automatically deleted because they can carry meaning.</p>
+<div id="c-highlight" class="highlight-box"></div>
+</section>
+<h2>Cleaning text does not cut the video</h2>
+<p>This tool only changes the text you give it. To remove the same words from a recording, use a transcript-based video editor and review the resulting cuts. Read <a href="../../guides/edit-video-by-editing-transcript/">how to edit a video by editing its transcript</a> and <a href="../../guides/remove-filler-words-and-silences/">how to remove filler words without sounding rushed</a>.</p>
+<div class="grid offers"><div class="card offer"><h3>Riverside</h3><p>Record remote guests on separate tracks and edit by transcript.</p><p><a class="btn" href="https://affiliate.riverside.com/xsv8xa7g88cl" rel="sponsored nofollow noopener" target="_blank" data-affiliate-slot="riverside">Explore Riverside for remote interviews</a><span class="affiliate-label">Affiliate link</span></p></div><div class="card offer"><h3>Descript</h3><p>Edit audio and video by editing the transcript.</p><p><a class="btn" href="https://www.descript.com/" rel="noopener" target="_blank" data-affiliate-slot="descript">See Descript&#x27;s transcript editor</a><span class="slot" title="Affiliate link slot: replaced with our tracked link once the program approves us">affiliate link pending approval</span></p></div></div>
+<p class="small">Sources checked December 29, 2026. Prices and limits can change; confirm them with the vendor before subscribing.</p>
+</div></main>
+<footer class="site"><div class="wrap"><a href="../../tools/">Free tools</a><a href="../../disclosure/">Affiliate disclosure</a><a href="../../privacy/">Privacy</a><a href="../../about/">About</a><a href="../../guides/">All guides</a><p>Edit by Transcript is independently published by Howard. We participate in affiliate programs, including OpusClip and Riverside, and may earn a commission through links marked as affiliate links. This site is not endorsed by or sponsored by Descript, OpusClip, VEED, Riverside, ElevenLabs or any other tool mentioned. Product names belong to their owners. Product details were checked between December 28 and December 29, 2026 and can change.</p></div></footer>
+<script src="../../assets/tools.js" defer></script>
+</body>
+</html>

@@ -18,3 +18,26 @@ table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}th,td
 .steps li{margin:.4em 0}.small{font-size:.9rem;color:var(--muted)}
 footer.site{border-top:1px solid var(--line);background:#fff;padding:22px 0;font-size:.9rem;color:var(--muted)}footer a{margin-right:12px}
 ol.toc{padding-left:1.2em}
+/* growth enhancements */
+
+.table-scroll{overflow-x:auto;margin:16px 0;max-width:100%;-webkit-overflow-scrolling:touch}
+.table-scroll:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1f5f5b;outline-offset:2px}
+button{font:inherit;font-weight:600;cursor:pointer;border:0}
+.affiliate-label{display:inline-block;font-size:.78rem;color:var(--muted);margin-left:7px}
+.field{margin:0 0 14px;min-width:0}.field label{display:block;font-weight:600;margin-bottom:5px;font-size:.96rem;line-height:1.4}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+input[type=number],select,textarea{display:block;width:100%;max-width:100%;padding:10px 12px;border:1px solid #a9afa8;border-radius:7px;background:#fff;color:var(--ink);font:inherit}
+input[type=file]{max-width:100%;font:inherit;font-size:.9rem}
+textarea{resize:vertical;line-height:1.5}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0}legend{font-weight:600}
+.check{display:flex;align-items:flex-start;gap:10px;margin:9px 0;line-height:1.4}.check input{margin-top:4px;flex:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.secondary{background:#fff;color:var(--ink);border:1px solid #a9afa8;border-radius:8px;padding:10px 16px}
+.result{border:2px solid var(--accent2);background:#f3faf7}.result p:last-child{margin-bottom:0}
+.offer h3{margin-top:0}.offer{min-width:0}.btn{max-width:100%;overflow-wrap:break-word}
+.crumbs{font-size:.9rem;margin-bottom:16px;color:var(--muted)}
+.highlight-box{white-space:pre-wrap;overflow-wrap:anywhere;background:#fbfaf7;border:1px solid var(--line);border-radius:8px;padding:12px;max-height:320px;overflow:auto}
+mark{background:#ffe99a;color:#1d2330}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:border-wrap;border:0}
+[hidden]{display:none!important}
+@media(max-width:520px){.fields{grid-template-columns:1fr}h1{font-size:1.8rem}.bar nav{display:flex;flex-wrap:wrap;gap:4px 12px}.bar nav a{margin-left:0}.card{padding:15px}.table-scroll table{min-width:560px}}

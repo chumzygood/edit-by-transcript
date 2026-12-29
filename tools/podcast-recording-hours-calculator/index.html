@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free podcast recording-hours calculator | Edit by Transcript</title>
+<meta name="description" content="Estimate monthly and yearly podcast recording time, including retakes and extra sessions, and compare separate-track needs with Riverside plan allowances.">
+<link rel="canonical" href="https://editbytranscript.com/tools/podcast-recording-hours-calculator/">
+<meta property="og:title" content="Free podcast recording-hours calculator | Edit by Transcript">
+<meta property="og:description" content="Estimate monthly and yearly podcast recording time, including retakes and extra sessions, and compare separate-track needs with Riverside plan allowances.">
+<meta property="og:url" content="https://editbytranscript.com/tools/podcast-recording-hours-calculator/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="Edit by Transcript">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://editbytranscript.com/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edit by Transcript: edit talking videos by editing the text">
+<meta name="twitter:image" content="https://editbytranscript.com/assets/social-card.png">
+<meta name="twitter:title" content="Free podcast recording-hours calculator | Edit by Transcript">
+<meta name="twitter:description" content="Estimate monthly and yearly podcast recording time, including retakes and extra sessions, and compare separate-track needs with Riverside plan allowances.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://editbytranscript.com/#website", "name": "Edit by Transcript", "url": "https://editbytranscript.com/", "inLanguage": "en"}, {"@type": "WebApplication", "@id": "https://editbytranscript.com/tools/podcast-recording-hours-calculator/#page", "name": "Podcast recording-hours calculator", "description": "Estimate monthly and yearly podcast recording time, including retakes and extra sessions, and compare separate-track needs with Riverside plan allowances.", "url": "https://editbytranscript.com/tools/podcast-recording-hours-calculator/", "inLanguage": "en", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "isPartOf": {"@id": "https://editbytranscript.com/#website"}, "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://editbytranscript.com/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://editbytranscript.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Podcast recording-hours calculator", "item": "https://editbytranscript.com/tools/podcast-recording-hours-calculator/"}]}]}</script>
+</head>
+<body>
+<div class="topdisc"><div class="wrap">Affiliate disclosure: some links on this site may earn us a commission if you buy, at no extra cost to you. <a href="../../disclosure/">How this works</a>.</div></div>
+<header class="site"><div class="wrap bar"><a class="brand" href="../../">Edit by Transcript</a><nav><a href="../../guides/">Guides</a><a href="../../compare/">Compare tools</a><a href="../../tools/">Free tools</a><a href="../../about/">About</a></nav></div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../tools/">Free tools</a></nav>
+<h1>Podcast recording-hours calculator</h1>
+<p class="lede">Plan for the time you actually record, including retakes and extra sessions. If you publish weekly, repeat the calculation with five episodes to check a busier month.</p>
+<form id="podcast-form" class="card tool-form">
+<div class="fields">
+<div class="field"><label for="p-count">Episodes per month</label><input id="p-count" name="p-count" type="number" inputmode="decimal" min="1" max="1000" step="1" value="4" required></div>
+<div class="field"><label for="p-min">Minutes per episode</label><input id="p-min" name="p-min" type="number" inputmode="decimal" min="1" max="1440" step="any" value="60" required></div>
+<div class="field"><label for="p-extra">Extra recorded minutes per episode</label><input id="p-extra" name="p-extra" type="number" inputmode="decimal" min="0" max="1440" step="any" value="5" required></div>
+<div class="field"><label for="p-other">Other recording minutes per month</label><input id="p-other" name="p-other" type="number" inputmode="decimal" min="0" max="100000" step="any" value="0" required></div>
+<div class="field"><label for="p-people">Participants per episode</label><input id="p-people" name="p-people" type="number" inputmode="decimal" min="1" max="100" step="1" value="2" required></div>
+<div class="field"><label for="p-buffer">Planning buffer (%)</label><input id="p-buffer" name="p-buffer" type="number" inputmode="decimal" min="0" max="200" step="any" value="10" required></div>
+</div>
+<div class="field"><label for="p-tracks">Do you need to download individual tracks?</label>
+<select id="p-tracks"><option value="yes">Yes, I edit separate tracks elsewhere</option><option value="no">No, finished exports are enough</option></select></div>
+<button type="submit" class="btn">Calculate recording hours</button>
+</form>
+<div id="podcast-result" class="card result" aria-live="polite"></div>
+<div class="grid offers"><div class="card offer"><h3>Riverside</h3><p>Record remote guests on separate tracks and edit by transcript.</p><p><a class="btn" href="https://affiliate.riverside.com/xsv8xa7g88cl" rel="sponsored nofollow noopener" target="_blank" data-affiliate-slot="riverside">Explore Riverside for remote interviews</a><span class="affiliate-label">Affiliate link</span></p></div></div>
+<h2>How the calculation works</h2>
+<p>Monthly hours = (episodes × (episode minutes + extra minutes) + other recording minutes) ÷ 60. The planning buffer is added separately so you can see both your base estimate and a larger estimate.</p>
+<p>Riverside counts session duration rather than multiplying it by the number of participants. The participant field only estimates how many participant-hours of files you would have for your own editing workflow.</p>
+<h2>Riverside comparison</h2>
+<p>The Riverside Pro and Grow plan cards list 15 and 20 hours per month of separate-track downloads. Other sections of Riverside's pricing page currently show different figures, so confirm your account's allowance. Riverside's help center says recording itself and exporting finished videos are unlimited.</p>
+<p>Read <a href="../../guides/riverside-recording-hours/">Riverside recording and download hours explained</a> or <a href="../../compare/riverside-vs-zoom/">compare Riverside with Zoom</a>.</p>
+<p class="small">Sources: <a href="https://support.riverside.com/hc/en-us/articles/22296539458973-About-download-hours">Riverside download-hours documentation</a>, <a href="https://riverside.com/pricing">Riverside pricing</a>.</p>
+<p class="small">Sources checked December 29, 2026. Prices and limits can change; confirm them with the vendor before subscribing.</p>
+</div></main>
+<footer class="site"><div class="wrap"><a href="../../tools/">Free tools</a><a href="../../disclosure/">Affiliate disclosure</a><a href="../../privacy/">Privacy</a><a href="../../about/">About</a><a href="../../guides/">All guides</a><p>Edit by Transcript is independently published by Howard. We participate in affiliate programs, including OpusClip and Riverside, and may earn a commission through links marked as affiliate links. This site is not endorsed by or sponsored by Descript, OpusClip, VEED, Riverside, ElevenLabs or any other tool mentioned. Product names belong to their owners. Product details were checked between December 28 and December 29, 2026 and can change.</p></div></footer>
+<script src="../../assets/tools.js" defer></script>
+</body>
+</html>

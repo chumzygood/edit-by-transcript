@@ -11,6 +11,7 @@ Independent guides on editing talking videos by transcript, removing filler word
 - [OpusClip vs Riverside: which should you use?](https://editbytranscript.com/compare/opusclip-vs-riverside/)
 - [OpusClip pricing and credits explained](https://editbytranscript.com/guides/opusclip-pricing-credits/)
 - [Riverside vs Zoom for recording podcasts](https://editbytranscript.com/compare/riverside-vs-zoom/)
+- [Riverside vs StreamYard vs Descript for recording podcasts](https://editbytranscript.com/compare/riverside-vs-streamyard/)
 - [Riverside recording and download hours explained](https://editbytranscript.com/guides/riverside-recording-hours/)
 - [Free OpusClip credit calculator](https://editbytranscript.com/tools/opusclip-credit-calculator/)
 - [Free podcast recording-hours calculator](https://editbytranscript.com/tools/podcast-recording-hours-calculator/)
